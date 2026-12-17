@@ -4,7 +4,7 @@
 
 **`Software Engineer`** **`Musician`** **`Creative Coder`** **`Loves to Learn`**
 
-I recently graduated with a double major in Computer Science and Musical Studies with a minor in African American Music.
+I graduated with a double major in Computer Science and Musical Studies with a minor in African American Music.
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Face.png" alt="Smiling Face" width="25" height="25" /> Pronouns: (she/her)
 
@@ -13,7 +13,7 @@ I recently graduated with a double major in Computer Science and Musical Studies
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Star.png" alt="Star" width="25" height="25" /> Fun fact: I took an immersive trip to The Gambia and Senegal, 
 <br> &nbsp; &nbsp; &nbsp;  where I studied West African drumming and dance for two weeks.
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Technologist%20Medium%20Skin%20Tone.png" alt="Technologist Medium Skin Tone" width="25" height="25" /> I’m currently learning how to create integration test with Selenium and working with the chat gpt api.
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Technologist%20Medium%20Skin%20Tone.png" alt="Technologist Medium Skin Tone" width="25" height="25" /> I’m currently learning Rust.
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Nerd%20Face.png" alt="Nerd Face" width="25" height="25" /> I’m looking for help with building out my GitHub.
 
